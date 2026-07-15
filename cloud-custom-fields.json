@@ -1,0 +1,3492 @@
+[
+    {
+        "id":  "customfield_10630",
+        "name":  "Archive Time (Hours)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10751",
+        "name":  "Reporter\u0027s Details",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10631",
+        "name":  "Include Email Updates",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10752",
+        "name":  "Reporter\u0027s Sub-department",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10510",
+        "name":  "Changelog / Release Notes",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10742",
+        "name":  "Reason for JIT Access",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10500",
+        "name":  "Tenant URL Name",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10621",
+        "name":  "LTTC Milestone",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10622",
+        "name":  "What if we don\u0027t do it?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10743",
+        "name":  "Salesforce Closed Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10501",
+        "name":  "Hotfix",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10744",
+        "name":  "If Defect, Next Steps",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10502",
+        "name":  "Instance Release Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10624",
+        "name":  "Role/Title",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10745",
+        "name":  "External issue ID (migrated 5)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10503",
+        "name":  "Actual Start Date/Time",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10625",
+        "name":  "Email",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10504",
+        "name":  "Application",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10746",
+        "name":  "Off Hours Change Request",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10626",
+        "name":  "Data Size (TB)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10505",
+        "name":  "Processing Workers Date Format",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10747",
+        "name":  "Region (RelativityOne)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10627",
+        "name":  "Files First",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10506",
+        "name":  "Security Approver/Rejector",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10748",
+        "name":  "Pause Collectors/Synthetics",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10628",
+        "name":  "External Owner/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10507",
+        "name":  "Close Code",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10749",
+        "name":  "Maintenance Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10629",
+        "name":  "Project Team",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10508",
+        "name":  "Planned Duration",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10509",
+        "name":  "Cost Implications",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10740",
+        "name":  "Access Request Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10741",
+        "name":  "Requesting JIT Tenant",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10620",
+        "name":  "Customer Success Team/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10731",
+        "name":  "Batch No",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10610",
+        "name":  "HR Standard Change Document",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10611",
+        "name":  "Environment",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10733",
+        "name":  "PROD Next Steps",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10612",
+        "name":  "HR Application",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10734",
+        "name":  "JIT_Tenant",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10613",
+        "name":  "Requested Resource",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10735",
+        "name":  "Downtime (hrs)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10614",
+        "name":  "External Salesforce Account Id",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10736",
+        "name":  "JIT_Component",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10615",
+        "name":  "Feedback Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10737",
+        "name":  "TIQ Service",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10616",
+        "name":  "Sponsor/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10738",
+        "name":  "Privacy Production Issue Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10617",
+        "name":  "Reason Code",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10739",
+        "name":  "Privacy Problem",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10618",
+        "name":  "Actions Taken",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10619",
+        "name":  "External Salesforce Instance Id",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10730",
+        "name":  "Privacy Application Sections",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10720",
+        "name":  "Found in Platform",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10600",
+        "name":  "Status Log",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10721",
+        "name":  "Found in Release Family",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10601",
+        "name":  "DevBranch Available Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10722",
+        "name":  "TIQ Environment",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10602",
+        "name":  "Feature Freeze Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10723",
+        "name":  "Customer Code",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10603",
+        "name":  "Planned Deployment Date (UK)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10724",
+        "name":  "Priv IQ Module",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10604",
+        "name":  "Planned Deployment Date (CA)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10725",
+        "name":  "Priv IQ Release",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10605",
+        "name":  "Current Phase",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10726",
+        "name":  "Project URL",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10606",
+        "name":  "Procurement - TEST",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10727",
+        "name":  "Deviated from Standard Workflow?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10728",
+        "name":  "Privacy Missing Features",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10607",
+        "name":  "Procurement Groups - TEST",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10729",
+        "name":  "Matter Name",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10608",
+        "name":  "Procurement Assets Finance - POC",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10609",
+        "name":  "Page Incident Management",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10714",
+        "name":  "Team - TRP",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10715",
+        "name":  "Goal",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10716",
+        "name":  "Percent Complete",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10717",
+        "name":  "Objective",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10718",
+        "name":  "Aspirations",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10708",
+        "name":  "SLA Violation",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10590",
+        "name":  "Planned Release Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10591",
+        "name":  "Planned Deployment Date (US)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10470",
+        "name":  "Testing Performed (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10592",
+        "name":  "Defect Freeze Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10350",
+        "name":  "Fixed in Build",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10471",
+        "name":  "Customer Benefit (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10593",
+        "name":  "Planned Deployment Date (BR)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10351",
+        "name":  "Storyboard ID",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10230",
+        "name":  "Scope",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10472",
+        "name":  "Verification Steps (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10594",
+        "name":  "Current Branch",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10352",
+        "name":  "TFS Created By",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10110",
+        "name":  "External issue ID",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10231",
+        "name":  "Likelihood",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10473",
+        "name":  "Planned End Date / Time (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10595",
+        "name":  "Related Jira Release",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10353",
+        "name":  "PagerDuty Incident URL",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10232",
+        "name":  "Mark for Deletion",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10474",
+        "name":  "Documentation (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10354",
+        "name":  "PagerDuty Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10596",
+        "name":  "Final Defect Freeze Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10112",
+        "name":  "Story Points",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10233",
+        "name":  "Project Launch Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10475",
+        "name":  "Implementation Steps (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10234",
+        "name":  "Resolution Plan Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10355",
+        "name":  "PagerDuty Resolved Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10597",
+        "name":  "Invariant Version Number",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10113",
+        "name":  "Department Objective",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10476",
+        "name":  "ITS Time to First Response",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10235",
+        "name":  "Deviation Request ID",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10356",
+        "name":  "Capitalizable Project",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10598",
+        "name":  "Planned Deployment Date (HK)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10114",
+        "name":  "Assigned Team",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10477",
+        "name":  "Configuration Change Inventory (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10346",
+        "name":  "Date Introduced",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10588",
+        "name":  "Release Version Number",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10104",
+        "name":  "Previous Due Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10467",
+        "name":  "RCA Folder Link",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10225",
+        "name":  "Vulnerability Source",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10347",
+        "name":  "Outcome Description",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10589",
+        "name":  "External Name",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10105",
+        "name":  "Scrub Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10468",
+        "name":  "Scope of Customers Impacted",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10226",
+        "name":  "Vendor Dependency",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10348",
+        "name":  "Target End Date Original",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10106",
+        "name":  "Owner",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10469",
+        "name":  "Escalation Reason (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10227",
+        "name":  "SLA Extension Details",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10107",
+        "name":  "Urgency",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10349",
+        "name":  "Tested By",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10228",
+        "name":  "Audience",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10229",
+        "name":  "Expected Production Deployment Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10109",
+        "name":  "Previous Due Date/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10580",
+        "name":  "Date Realized",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10460",
+        "name":  "Testing Evidence (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10581",
+        "name":  "External issue ID (migrated 2)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10340",
+        "name":  "Next Steps",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10461",
+        "name":  "Salesforce Created / Open Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10582",
+        "name":  "Budget Department",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10341",
+        "name":  "Impacted Assets",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10462",
+        "name":  "Detection",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10220",
+        "name":  "Resolve SLA",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10583",
+        "name":  "Expected Costs (monthly) (USD)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10100",
+        "name":  "Health: Overall",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10342",
+        "name":  "Initial Event",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10463",
+        "name":  "Reported Tenant/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10221",
+        "name":  "Security Severity",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10584",
+        "name":  "Term",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10101",
+        "name":  "Actual Release Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10343",
+        "name":  "Investigation Detected/Reported",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10222",
+        "name":  "Webber",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10464",
+        "name":  "ITS Time to Resolution",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10585",
+        "name":  "Date Identified",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10344",
+        "name":  "Investigation Ended",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10102",
+        "name":  "Department",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10465",
+        "name":  "Document URL (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10586",
+        "name":  "Release Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10345",
+        "name":  "Potential Critical Defect",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10587",
+        "name":  "Release Family",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10103",
+        "name":  "Project Security Score",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10224",
+        "name":  "Deviation Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10466",
+        "name":  "Resolution Description (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10698",
+        "name":  "Complexity",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10214",
+        "name":  "Host/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10456",
+        "name":  "5 Whys",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10577",
+        "name":  "Opportunity Value (USD)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10335",
+        "name":  "Investigation Report Delivered",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10215",
+        "name":  "Last Vendor Check-In",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10457",
+        "name":  "Planned Start Date/Time (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10336",
+        "name":  "Priority Override Reason",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10578",
+        "name":  "Opportunity Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10458",
+        "name":  "Incident Resolution Action",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10216",
+        "name":  "Escalation Priority",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10337",
+        "name":  "Release Notes at Story Level",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10579",
+        "name":  "Initiated by",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10459",
+        "name":  "Timeline",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10217",
+        "name":  "Applicable Framework/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10338",
+        "name":  "TFS Changed Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10218",
+        "name":  "Release Note Description",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10339",
+        "name":  "IP Address",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10219",
+        "name":  "Acknowledge by",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10690",
+        "name":  "Future State of Business",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10570",
+        "name":  "Related Contract/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10691",
+        "name":  "Dollar Value over Year",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10450",
+        "name":  "Confidence Score",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10571",
+        "name":  "In-year Budgetary Savings (USD)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10692",
+        "name":  "Change Risk (Business)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10451",
+        "name":  "Troubleshooting Steps (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10693",
+        "name":  "Weeks Spend (IT Team)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10330",
+        "name":  "Root Cause Category",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10572",
+        "name":  "Budget Run Rate (monthly) (USD)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10452",
+        "name":  "What Went Wrong",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10210",
+        "name":  "Planned Delivery by Due Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10573",
+        "name":  "ERRC-related",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10331",
+        "name":  "Risks",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10453",
+        "name":  "Backout Steps (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10695",
+        "name":  "New Software Cost",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10211",
+        "name":  "SLA Extension",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10574",
+        "name":  "FP\u0026A Review",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10332",
+        "name":  "Product",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10454",
+        "name":  "Change Reason (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10212",
+        "name":  "SLA Extension - Reasoning",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10575",
+        "name":  "Opportunity Rationalization Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10333",
+        "name":  "Triage Start",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10213",
+        "name":  "Risk Acceptance",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10455",
+        "name":  "What Went Well",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10576",
+        "name":  "Involvement Level",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10334",
+        "name":  "Incident Contained",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10203",
+        "name":  "Vulnerability Classification",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10566",
+        "name":  "newRelicMuteId",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10324",
+        "name":  "Commit/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10445",
+        "name":  "Detectable Details",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10687",
+        "name":  "New License Required",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10204",
+        "name":  "Vendor Link / CVE Number",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10446",
+        "name":  "Trigger",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10567",
+        "name":  "Communication Plan",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10325",
+        "name":  "Test Coverage",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10688",
+        "name":  "New License Cost",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10205",
+        "name":  "Discovered By Tool",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10447",
+        "name":  "Salesforce Date/Time of Resolution",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10568",
+        "name":  "Waiting on date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10326",
+        "name":  "Review Outcome",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10689",
+        "name":  "Guild Assessment",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10206",
+        "name":  "Pattern",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10448",
+        "name":  "Scope of Impact (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10569",
+        "name":  "GDPR Assignment",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10327",
+        "name":  "Resolve Forecast",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10207",
+        "name":  "Found in Build",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10449",
+        "name":  "Impact Details",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10328",
+        "name":  "Short Description",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10208",
+        "name":  "Resolution Plan",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10329",
+        "name":  "Performance Impact",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10209",
+        "name":  "Resolution Plan Accepted",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10680",
+        "name":  "Implementation Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10560",
+        "name":  "Dependencies",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10681",
+        "name":  "Plan Due",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10561",
+        "name":  "Supporting Data",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10682",
+        "name":  "Implementation Due",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10440",
+        "name":  "Controllable Details",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10320",
+        "name":  "Task Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10562",
+        "name":  "Key Success Metrics",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10683",
+        "name":  "Category",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10441",
+        "name":  "Controllable",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10200",
+        "name":  "Responders",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10321",
+        "name":  "PagerDuty ID",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10442",
+        "name":  "Detectable",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10684",
+        "name":  "Priority Initiative Workstream",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10201",
+        "name":  "Impact (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10564",
+        "name":  "DS Stage",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10322",
+        "name":  "Test Category",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10443",
+        "name":  "External Salesforce Id - RCA",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10685",
+        "name":  "Current State of Business",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10202",
+        "name":  "CVSS",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10565",
+        "name":  "Portfolio Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10323",
+        "name":  "PagerDuty Team",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10444",
+        "name":  "Did we meet our SLO/SLA requirements",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10686",
+        "name":  "Change Complexity (Business)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10313",
+        "name":  "Capitalizable",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10555",
+        "name":  "Shared With",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10434",
+        "name":  "PCD Designation Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10676",
+        "name":  "Corrective Action Plan Planned",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10556",
+        "name":  "Customer Experience",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10314",
+        "name":  "Trigger Criteria",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10435",
+        "name":  "PCD Resolved",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10677",
+        "name":  "Corrective Action Plan Due",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10557",
+        "name":  "Health: Timeline",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10315",
+        "name":  "Backout Plan",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10436",
+        "name":  "Epic Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10678",
+        "name":  "Correction Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10558",
+        "name":  "No Action Impact",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10316",
+        "name":  "TFS Closed Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10679",
+        "name":  "Corrective Action Plan Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10437",
+        "name":  "Resolve SLA .",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10559",
+        "name":  "RMT Review",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10317",
+        "name":  "Investigation Category",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10438",
+        "name":  "Server Backport Candidate",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10318",
+        "name":  "TFS Changed By",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10439",
+        "name":  "Help Needed",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10319",
+        "name":  "Initial Vector",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10670",
+        "name":  "Risk Level",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10671",
+        "name":  "Risk Statement",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10550",
+        "name":  "Initiative Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10672",
+        "name":  "Corrective Action Plan",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10430",
+        "name":  "PCD Flagged Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10551",
+        "name":  "Program Review",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10310",
+        "name":  "Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10552",
+        "name":  "External issue ID (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10673",
+        "name":  "Date Identified (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10431",
+        "name":  "Criteria Not Met",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10553",
+        "name":  "Suggested By",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10674",
+        "name":  "Date Correction Due",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10432",
+        "name":  "Designation",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10312",
+        "name":  "GIT URL",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10554",
+        "name":  "Example Goals",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10433",
+        "name":  "PCD Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10675",
+        "name":  "Date Correction Actual",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10665",
+        "name":  "Documentation Affected Description",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10423",
+        "name":  "Project Onboarding Complete",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10302",
+        "name":  "Sprint Points Achieved",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10544",
+        "name":  "Accounting Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10666",
+        "name":  "Overall Health Explanation",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10424",
+        "name":  "Alert Count",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10303",
+        "name":  "Security Team",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10545",
+        "name":  "Effort Score",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10425",
+        "name":  "Work Around Due",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10667",
+        "name":  "Statement of Non-conformity",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10304",
+        "name":  "Reported Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10546",
+        "name":  "Effort",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10305",
+        "name":  "Affects Deployment Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10426",
+        "name":  "Customer Count",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10668",
+        "name":  "Remediation Plan",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10547",
+        "name":  "Feature Readiness Assessment",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10306",
+        "name":  "TFS ID",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10427",
+        "name":  "RCA Due",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10669",
+        "name":  "Correction",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10548",
+        "name":  "Impact Score",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10307",
+        "name":  "TFS Created Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10428",
+        "name":  "Platform (Assisted Assignment)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10549",
+        "name":  "Initiative Category",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10308",
+        "name":  "PagerDuty Acknowledged Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10429",
+        "name":  "Partners Comm",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10309",
+        "name":  "Incident Category",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10660",
+        "name":  "Documentation Affected?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10661",
+        "name":  "Department",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10540",
+        "name":  "Business Value / Impact",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10662",
+        "name":  "Corrective Action Plan Complete",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10420",
+        "name":  "Problem Management",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10541",
+        "name":  "Health: Scope",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10663",
+        "name":  "Reference Number",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10421",
+        "name":  "Non-Partners Comm",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10542",
+        "name":  "Health: Resources",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10300",
+        "name":  "Customer Impact",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10664",
+        "name":  "Plan Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10422",
+        "name":  "Resolved by Support",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10301",
+        "name":  "Project Milestones",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10543",
+        "name":  "Customer",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10412",
+        "name":  "Defect Introduced",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10533",
+        "name":  "Product Owner",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10654",
+        "name":  "Requesting Vertical",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10413",
+        "name":  "Feature-FLA-Paired-Text",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10534",
+        "name":  "Sprint Report URL",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10414",
+        "name":  "Work Around Provided",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10535",
+        "name":  "Sprint Points Committed",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10656",
+        "name":  "Project Stage",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10415",
+        "name":  "Alert Key",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10536",
+        "name":  "Accomplishments",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10657",
+        "name":  "Benefits",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10416",
+        "name":  "Release Family (Assisted Assignment)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10658",
+        "name":  "Technical SMEs",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10537",
+        "name":  "OKRs Impacted",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10417",
+        "name":  "Communication",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10659",
+        "name":  "Non-conformity Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10538",
+        "name":  "Priorities",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10418",
+        "name":  "Messaging Level",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10539",
+        "name":  "FTE Allocated",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10419",
+        "name":  "Feature FLA (Assisted Assignment)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10771",
+        "name":  "Assigned Team - COPY",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10650",
+        "name":  "Size of Migration Opportunity (TB)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10772",
+        "name":  "Instance - COPY",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10530",
+        "name":  "Week Of",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10651",
+        "name":  "Lowlights",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10773",
+        "name":  "Tenant Bundle",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10410",
+        "name":  "Productboard URL",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10652",
+        "name":  "Highlights",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10411",
+        "name":  "Generate Runbook Templates",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10774",
+        "name":  "AgentSessions",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10522",
+        "name":  "Release",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10401",
+        "name":  "Project Size",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10643",
+        "name":  "Gainsight Reference",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10523",
+        "name":  "Provision Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10644",
+        "name":  "Data TB Last",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10402",
+        "name":  "Impact Minutes",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10524",
+        "name":  "Time to approve normal change",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10645",
+        "name":  "Project Phase",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10403",
+        "name":  "Alert Definition Environment",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10767",
+        "name":  "Tenant/s - COPY",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10525",
+        "name":  "Time to close after resolution",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10646",
+        "name":  "Pluses",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10404",
+        "name":  "Alert Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10768",
+        "name":  "Feature (FLA) - COPY",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10526",
+        "name":  "FTE Active",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10647",
+        "name":  "Deltas",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10405",
+        "name":  "Requesting Team",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10769",
+        "name":  "Department Owner - COPY",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10648",
+        "name":  "Key Learnings",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10406",
+        "name":  "Alert Link",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10528",
+        "name":  "Burden",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10407",
+        "name":  "Root Cause Categorization",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10649",
+        "name":  "Server Data (TB)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10529",
+        "name":  "Demo URL",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10408",
+        "name":  "RCA Provided",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10409",
+        "name":  "Alert Last Occurred",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10640",
+        "name":  "Success Rate (%)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10520",
+        "name":  "Closed Date/Time",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10641",
+        "name":  "Is Blocker",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10521",
+        "name":  "Pod",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10400",
+        "name":  "Work Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10642",
+        "name":  "Workspaces / Jobs",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10632",
+        "name":  "Move Time (Hours)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10753",
+        "name":  "Stakeholder Department",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10511",
+        "name":  "Closed By",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10633",
+        "name":  "Planning Item",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10754",
+        "name":  "Sub-Department - Current",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10512",
+        "name":  "QC Required?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10634",
+        "name":  "Restore Time (Hours)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10513",
+        "name":  "Hive ID",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10755",
+        "name":  "Sub-Department - New",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10635",
+        "name":  "Number of Workspaces",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10514",
+        "name":  "QC Comments",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10756",
+        "name":  "Associated Toggle",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10636",
+        "name":  "End to End Time (Hours)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10515",
+        "name":  "Storage Redundancy",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10757",
+        "name":  "POD - ReadOnly",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10637",
+        "name":  "Migrate",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10516",
+        "name":  "Deployment Method",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10758",
+        "name":  "IT Application Component",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10517",
+        "name":  "CAB Comments",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10638",
+        "name":  "Data TB WoW",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10518",
+        "name":  "POC",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10639",
+        "name":  "ARM / ROSE",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10519",
+        "name":  "Approval Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10190",
+        "name":  "Time to resolution",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10191",
+        "name":  "Resolved By",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10192",
+        "name":  "External Resolution SLA",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10193",
+        "name":  "Business Title - New",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10194",
+        "name":  "Job Profile - New",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10195",
+        "name":  "End Customer",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10196",
+        "name":  "Instance",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10197",
+        "name":  "Reporter\u0027s Manager",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10077",
+        "name":  "Department Key Result",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10198",
+        "name":  "Time to first response",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10199",
+        "name":  "Request language",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10078",
+        "name":  "Strategic Pillar",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10079",
+        "name":  "CNT Migration Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10180",
+        "name":  "Runbook Link",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10181",
+        "name":  "Payout Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10182",
+        "name":  "Troubleshooting Steps",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10183",
+        "name":  "Configuration Item/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10184",
+        "name":  "Escalate To:",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10185",
+        "name":  "Type of Issue",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10186",
+        "name":  "Alternate Approver",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10187",
+        "name":  "On Hold Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10188",
+        "name":  "Manager Approval",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10189",
+        "name":  "Document URL",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10290",
+        "name":  "Change Reason",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10170",
+        "name":  "Rebill Invoice Number",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10291",
+        "name":  "IT Standard Change Document",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10171",
+        "name":  "Customer ARR",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10292",
+        "name":  "Scope of Impact",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10172",
+        "name":  "Location",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10293",
+        "name":  "Planned End Date / Time",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10173",
+        "name":  "Credit as % of ARR",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10294",
+        "name":  "Requires Downtime",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10174",
+        "name":  "Incident Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10295",
+        "name":  "Testing Performed",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10175",
+        "name":  "State",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10296",
+        "name":  "Testing Evidence",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10176",
+        "name":  "External Reporter\u0027s Region",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10297",
+        "name":  "Documentation",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10177",
+        "name":  "Related Invoice Number",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10298",
+        "name":  "Error Message",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10178",
+        "name":  "Requested Credit Amount",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10299",
+        "name":  "Acknowledge SLA",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10179",
+        "name":  "City",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10280",
+        "name":  "Stakeholder/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10281",
+        "name":  "Release Notes? ...",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10160",
+        "name":  "Workspace/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10282",
+        "name":  "Opened By",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10161",
+        "name":  "Business Title - Current",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10283",
+        "name":  "Requesting Department/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10041",
+        "name":  "Project overview key",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10162",
+        "name":  "Length of Outage",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10163",
+        "name":  "Credit Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10284",
+        "name":  "Defect Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10042",
+        "name":  "Project overview status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10164",
+        "name":  "Data Source",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10285",
+        "name":  "EA Comments",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10043",
+        "name":  "Design",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10165",
+        "name":  "Workspace Id(s)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10286",
+        "name":  "Severity",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10166",
+        "name":  "Credit Memo ID",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10287",
+        "name":  "Change Type (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10167",
+        "name":  "Approved Credit Amount",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10288",
+        "name":  "Updated By",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10168",
+        "name":  "Report",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10289",
+        "name":  "Customer Benefit",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10169",
+        "name":  "Product Offering",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10038",
+        "name":  "Vulnerability",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10159",
+        "name":  "Data Domain",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10039",
+        "name":  "Focus Areas",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10390",
+        "name":  "Control Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10270",
+        "name":  "Root Cause",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10391",
+        "name":  "Compliance Review Result",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10271",
+        "name":  "Work Around",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10392",
+        "name":  "Control Maturity",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10150",
+        "name":  "Job Profile - Current",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10030",
+        "name":  "Submitted forms",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10272",
+        "name":  "Change Complexity",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10151",
+        "name":  "Vendor",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10393",
+        "name":  "Exception Acceptance Details",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10273",
+        "name":  "Security Impact Assessment",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10031",
+        "name":  "Open forms",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10152",
+        "name":  "Escalation Reason",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10394",
+        "name":  "Evidence Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10274",
+        "name":  "Known Issue Description",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10032",
+        "name":  "Work category",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10153",
+        "name":  "Effective Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10395",
+        "name":  "Start Date (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10275",
+        "name":  "Planned Start Date/Time",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10033",
+        "name":  "Locked forms",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10154",
+        "name":  "Tune Alerts",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10396",
+        "name":  "Test Evidence Frequency",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10276",
+        "name":  "SaaS Rationalization Requirement?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10034",
+        "name":  "Total forms",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10397",
+        "name":  "Evidence Location",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10155",
+        "name":  "IT Services",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10277",
+        "name":  "Backout Steps",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10035",
+        "name":  "Request participants",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10156",
+        "name":  "Department - New",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10036",
+        "name":  "Satisfaction",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10278",
+        "name":  "New Software Requirement?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10399",
+        "name":  "Evidence Details",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10157",
+        "name":  "Account (Assets)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10037",
+        "name":  "Satisfaction date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10279",
+        "name":  "Verification Steps",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10158",
+        "name":  "Department - Current",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10027",
+        "name":  "[CHART] Time in Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10269",
+        "name":  "Documentation Assessment",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10148",
+        "name":  "Category",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10028",
+        "name":  "Goals",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10149",
+        "name":  "Documentation Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10029",
+        "name":  "Work item created forms",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10380",
+        "name":  "Month",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10381",
+        "name":  "Manager",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10260",
+        "name":  "Change Risk (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10382",
+        "name":  "Assigned Team (Text Field) - PB",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10140",
+        "name":  "Tenant/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10261",
+        "name":  "Test Field Sherzod",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10383",
+        "name":  "Control #",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10141",
+        "name":  "Requirements Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10020",
+        "name":  "Sprint",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10262",
+        "name":  "EA Review Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10142",
+        "name":  "Finance Systems Applications",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10384",
+        "name":  "Compliance Domain",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10021",
+        "name":  "Flagged",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10263",
+        "name":  "Value to Priority Initiative",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10022",
+        "name":  "Target start",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10143",
+        "name":  "Tax Year",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10385",
+        "name":  "ISO/IEC 27001:2013 Clause (D)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10264",
+        "name":  "Department Owner",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10023",
+        "name":  "Target end",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10144",
+        "name":  "SOP Correction",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10386",
+        "name":  "Control Team Applicability",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10265",
+        "name":  "Request Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10024",
+        "name":  "Sentiment",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10145",
+        "name":  "Service Catalog",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10387",
+        "name":  "Compliance Control Title",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10266",
+        "name":  "Designated Backup Contact",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10025",
+        "name":  "Approvals",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10388",
+        "name":  "LogicGate External Id",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10146",
+        "name":  "Employee Affected",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10267",
+        "name":  "Strategic Pillar",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10026",
+        "name":  "[CHART] Date of First Response",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10389",
+        "name":  "Inception Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10147",
+        "name":  "Approvers (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10268",
+        "name":  "Stakeholders",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10379",
+        "name":  "What was found?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10137",
+        "name":  "Roadmap",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10258",
+        "name":  "Business Value",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10016",
+        "name":  "Story point estimate",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10138",
+        "name":  "Business Capability",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10259",
+        "name":  "Implementation Steps",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10017",
+        "name":  "Issue color",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10139",
+        "name":  "IT Application",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10018",
+        "name":  "Parent Link",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10019",
+        "name":  "Rank",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10490",
+        "name":  "Actual End Date/Time",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10491",
+        "name":  "Close Subcode",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10370",
+        "name":  "Journey",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10250",
+        "name":  "Project Category",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10492",
+        "name":  "Monitoring / Alerts",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10371",
+        "name":  "Requesting Sub-Department/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10130",
+        "name":  "Add Individual Collaborator/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10251",
+        "name":  "Assignee Team",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10493",
+        "name":  "Retroactive Change?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10372",
+        "name":  "Time to Acknowledge - Cloud Services",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10131",
+        "name":  "Source",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10494",
+        "name":  "CAB Approver/Rejector",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10010",
+        "name":  "Request Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10252",
+        "name":  "Actions Required",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10373",
+        "name":  "Time to Acknowledge",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10132",
+        "name":  "Reporter\u0027s Department",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10495",
+        "name":  "Business Impact of Failure",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10011",
+        "name":  "Epic Name",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10253",
+        "name":  "Next Steps Description",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10374",
+        "name":  "Exception Noted",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10133",
+        "name":  "Individual Collaborator/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10375",
+        "name":  "Compliance Clause",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10496",
+        "name":  "Change Request Options",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10012",
+        "name":  "Epic Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10254",
+        "name":  "Configuration Change Inventory",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10134",
+        "name":  "Reporter\u0027s Region",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10376",
+        "name":  "Compliance Control Documentation",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10497",
+        "name":  "Tenant ID",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10255",
+        "name":  "EA Review Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10013",
+        "name":  "Epic Color",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10135",
+        "name":  "HR Team",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10377",
+        "name":  "Was Test Completed?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10498",
+        "name":  "Customer-Managed Keys (CMK)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10256",
+        "name":  "External Id",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10014",
+        "name":  "Epic Link",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10136",
+        "name":  "Creative Work",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10378",
+        "name":  "Secondary Owner",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10257",
+        "name":  "Backout Time",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10499",
+        "name":  "Monitoring Links",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10015",
+        "name":  "Start date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10489",
+        "name":  "Uses Automation",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10247",
+        "name":  "Release Notes?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10005",
+        "name":  "Change type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10126",
+        "name":  "Creative Work Description",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10368",
+        "name":  "Tech Debt",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10248",
+        "name":  "Tenable Plugin ID",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10006",
+        "name":  "Change risk",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10127",
+        "name":  "Project Lead",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10369",
+        "name":  "Waiting On Reason",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10128",
+        "name":  "Size",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10249",
+        "name":  "POAM ID",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10007",
+        "name":  "Change reason",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10129",
+        "name":  "Actual End Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10008",
+        "name":  "Actual start",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10009",
+        "name":  "Actual end",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10480",
+        "name":  "Add Individual Collaborator/s (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10481",
+        "name":  "SD Standard Change Document",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10360",
+        "name":  "Business Impact",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10240",
+        "name":  "Software Catalog",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10482",
+        "name":  "Subcategory",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10361",
+        "name":  "Risk Rating",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10241",
+        "name":  "Found in Deployment Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10483",
+        "name":  "Failed Tenant/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10362",
+        "name":  "Investigation Called",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10120",
+        "name":  "Metric",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10242",
+        "name":  "Test Plan",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10484",
+        "name":  "Linked Ticket",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10000",
+        "name":  "Development",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10363",
+        "name":  "Slack Channel",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10121",
+        "name":  "Current Value",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10485",
+        "name":  "CS Ticket",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10001",
+        "name":  "Team",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10243",
+        "name":  "SLA Extension Count",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10364",
+        "name":  "Known Issue?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10122",
+        "name":  "Previous Health: Overall",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10486",
+        "name":  "Maintenance Window",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10002",
+        "name":  "Organizations",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10244",
+        "name":  "Risk Acceptance Details",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10365",
+        "name":  "Version Introduced",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10123",
+        "name":  "Reviewer(s)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10487",
+        "name":  "Requested Date/Time",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10003",
+        "name":  "Approvers",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10245",
+        "name":  "Mitigation Status",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10124",
+        "name":  "Acceptance Criteria",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10366",
+        "name":  "Server Impact",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10488",
+        "name":  "Unauthorized Change",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10004",
+        "name":  "Impact",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10246",
+        "name":  "Mitigation Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10125",
+        "name":  "Sox Compliance",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10367",
+        "name":  "Themes",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10236",
+        "name":  "Vulnerability Description",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10357",
+        "name":  "TFS Closed By",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10599",
+        "name":  "QGate Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10115",
+        "name":  "Program",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10478",
+        "name":  "Designated Backup Contact (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10237",
+        "name":  "Software-Catalog-Paired-Text",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10116",
+        "name":  "Target Start Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10358",
+        "name":  "Detection Category",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10479",
+        "name":  "Alternate Approver (migrated)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10238",
+        "name":  "Closed in Violation?",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10117",
+        "name":  "On Hold Reason",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10359",
+        "name":  "Detection Subcategory",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10118",
+        "name":  "Resolution Description",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10119",
+        "name":  "CNT Item Component",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10090",
+        "name":  "Objective Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10091",
+        "name":  "% Complete",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10092",
+        "name":  "Vertical",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10093",
+        "name":  "Status Reason",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10094",
+        "name":  "CNT Component Type",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10095",
+        "name":  "Score",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10096",
+        "name":  "Target Value",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10097",
+        "name":  "External Customer Breaking Change",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10098",
+        "name":  "Strategic Program",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10099",
+        "name":  "Owner/s",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10080",
+        "name":  "CNT Item",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10081",
+        "name":  "Status Description",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10082",
+        "name":  "RCA Object",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10083",
+        "name":  "Target End Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10084",
+        "name":  "Actual Start Date",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10085",
+        "name":  "Breakage",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10086",
+        "name":  "Priority Initiative",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10088",
+        "name":  "Feature (FLA)",
+        "custom":  true
+    },
+    {
+        "id":  "customfield_10089",
+        "name":  "Domain Old",
+        "custom":  true
+    }
+]

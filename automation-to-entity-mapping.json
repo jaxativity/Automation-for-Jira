@@ -1,0 +1,171 @@
+[
+    {
+        "projects":  [
+                         "16300"
+                     ],
+        "dc_rule_id":  187,
+        "name":  "CM: Modify \u0027Customer Request Type\u0027",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "16300"
+                     ],
+        "dc_rule_id":  188,
+        "name":  "CM: Modify \u0027Onboard Tenant\u0027",
+        "custom_fields":  [
+                              "customfield_13801",
+                              "customfield_19525",
+                              "customfield_19526",
+                              "customfield_19711",
+                              "customfield_22202",
+                              "customfield_25902"
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "16100"
+                     ],
+        "dc_rule_id":  246,
+        "name":  "Escalation4Incident | FEDRAMPSCREENSHARE | Create",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "16100"
+                     ],
+        "dc_rule_id":  247,
+        "name":  "Escalation4Incident | FEDRAMPSCREENSHARE | Update",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "18200"
+                     ],
+        "dc_rule_id":  379,
+        "name":  "Escalation4Incident | PSD | Create v1",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "18200"
+                     ],
+        "dc_rule_id":  294,
+        "name":  "Escalation4Incident | PSD| Update v1",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "18200"
+                     ],
+        "dc_rule_id":  428,
+        "name":  "Escalation4Incident | PSD| Update| Issue type",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "16300"
+                     ],
+        "dc_rule_id":  413,
+        "name":  "Escalation4Incident | SDSD | Create v1",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "16300"
+                     ],
+        "dc_rule_id":  414,
+        "name":  "Escalation4Incident | SDSD | Update v1",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "16100"
+                     ],
+        "dc_rule_id":  230,
+        "name":  "FRSS | nFeed Team Object CF -\u003e Insight Team CF Synchronization.",
+        "custom_fields":  [
+                              "customfield_11312"
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "16300"
+                     ],
+        "dc_rule_id":  305,
+        "name":  "Harness CRs | Update Jira Issue with Assigned Team Insight Key",
+        "custom_fields":  [
+                              "customfield_23101"
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "13201"
+                     ],
+        "dc_rule_id":  378,
+        "name":  "LogicGate-\u003eJira Feature (FLA) and Assigned Team Synchronization",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "11200",
+                         "11213"
+                     ],
+        "dc_rule_id":  240,
+        "name":  "Productboard-\u003eJira Feature (FLA) and Assigned Team Synchronization",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    },
+    {
+        "projects":  [
+                         "16300",
+                         "16800",
+                         "17200",
+                         "17600",
+                         "17601",
+                         "18000",
+                         "18100",
+                         "18500",
+                         "19000",
+                         "19200"
+                     ],
+        "dc_rule_id":  253,
+        "name":  "Service Desk | Aggregate \u0027Request Participants\u0027 to \u0027Watchers\u0027 list",
+        "custom_fields":  [
+
+                          ],
+        "state":  "ENABLED"
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "cloud_id":  "10122",
+        "dc_id":  "11200",
+        "dc_key":  "DEVOPS",
+        "cloud_key":  "DEVOPS"
+    },
+    {
+        "cloud_id":  "10124",
+        "dc_id":  "11213",
+        "dc_key":  "REL",
+        "cloud_key":  "REL"
+    },
+    {
+        "cloud_id":  "10041",
+        "dc_id":  "13201",
+        "dc_key":  "CTE",
+        "cloud_key":  "CTE"
+    },
+    {
+        "cloud_id":  "10078",
+        "dc_id":  "16100",
+        "dc_key":  "FRSS",
+        "cloud_key":  "FRSS"
+    },
+    {
+        "cloud_id":  "10125",
+        "dc_id":  "16300",
+        "dc_key":  "SDSD",
+        "cloud_key":  "SDSD"
+    },
+    {
+        "cloud_id":  "10046",
+        "dc_id":  "16800",
+        "dc_key":  "ITS",
+        "cloud_key":  "ITS"
+    },
+    {
+        "cloud_id":  "10049",
+        "dc_id":  "17200",
+        "dc_key":  "BI",
+        "cloud_key":  "BI"
+    },
+    {
+        "cloud_id":  "10045",
+        "dc_id":  "17600",
+        "dc_key":  "FAC",
+        "cloud_key":  "FAC"
+    },
+    {
+        "cloud_id":  "10080",
+        "dc_id":  "17601",
+        "dc_key":  "PFC",
+        "cloud_key":  "PFC"
+    },
+    {
+        "cloud_id":  "10035",
+        "dc_id":  "18000",
+        "dc_key":  "HRSD",
+        "cloud_key":  "HRSD"
+    },
+    {
+        "cloud_id":  "10040",
+        "dc_id":  "18100",
+        "dc_key":  "SDOSD",
+        "cloud_key":  "SDOSD"
+    },
+    {
+        "cloud_id":  "10123",
+        "dc_id":  "18200",
+        "dc_key":  "PSD",
+        "cloud_key":  "PSD"
+    },
+    {
+        "cloud_id":  "10053",
+        "dc_id":  "18500",
+        "dc_key":  "SECSD",
+        "cloud_key":  "SECSD"
+    },
+    {
+        "cloud_id":  "10062",
+        "dc_id":  "19000",
+        "dc_key":  "FINSD",
+        "cloud_key":  "FINSD"
+    },
+    {
+        "cloud_id":  "10075",
+        "dc_id":  "19200",
+        "dc_key":  "SALESSD",
+        "cloud_key":  "SALESSD"
+    }
+]
