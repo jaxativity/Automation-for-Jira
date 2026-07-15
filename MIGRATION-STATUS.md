@@ -29,27 +29,34 @@
 | 19000 | FINSD | 10062 | FINSD | Finance Service Desk |
 | 19200 | SALESSD | 10075 | SALESSD | Sales / Revenue Operations Support Center |
 
-## In Progress 🔄
+## Completed 🔄
 
-### 3. Custom Field Mapping
-**Status**: Awaiting DC field names
+### 3. Custom Field Mapping ✅
+**Status**: Complete
 
-Need to identify Cloud equivalents for DC custom fields:
-- `customfield_11312` → Cloud ?
-- `customfield_13801` → Cloud ?
-- `customfield_19525` → Cloud ?
-- `customfield_19526` → Cloud ?
-- `customfield_23101` → Cloud ?
+| DC Field ID | DC Name | Cloud Field ID | Cloud Name | Status |
+|---|---|---|---|---|
+| customfield_13801 | Implementation Steps | customfield_10259 | Implementation Steps | ✅ Mapped |
+| customfield_19525 | Verification Steps | customfield_10279 | Verification Steps | ✅ Mapped |
+| customfield_19526 | Backout Steps | customfield_10277 | Backout Steps | ✅ Mapped |
+| customfield_23101 | Assigned Team (Text Field) - PB | customfield_10382 | Assigned Team (Text Field) - PB | ✅ Mapped |
+| customfield_11312 | NOT FOUND in DC | UNKNOWN | UNKNOWN | ⚠️ Manual Review Needed |
 
-### 4. Insight Object Mapping
-**Status**: Pending
+### 4. Insight Object Mapping ⚠️
+**Status**: Not Found in DC
 
-Need to find Cloud Insight module equivalents for DC objects:
-- PDI-2177
-- PTCI-1561
-- PTCI-1628
-- REL-442409
-- REL-587081
+All Insight objects do not exist in DC source:
+- PDI-2177 → NOT FOUND
+- PTCI-1561 → NOT FOUND  
+- PTCI-1628 → NOT FOUND
+- REL-442409 → NOT FOUND
+- REL-587081 → NOT FOUND
+
+**Decision**: These objects are referenced in automations but don't exist in DC. May be:
+- Deleted objects
+- Archived objects
+- Invalid references
+- Requires manual investigation or removal from automations
 
 ## Entity Reference Summary
 
@@ -77,20 +84,29 @@ Need to find Cloud Insight module equivalents for DC objects:
 | Productboard->Jira Feature (FLA) and Assigned Team Sync | 362 | 2 | 1 | 1 | 🔄 Pending CF + insight obj |
 | Service Desk \| Aggregate 'Request Participants' | 220 | 10 | 0 | 1 | 🔄 Pending insight obj |
 
-## Next Steps
+## Migration Readiness
 
-1. **Provide DC Custom Field Names** (for mapping)
-   - What are customfield_11312, 13801, 19525, 19526, 23101?
+### ✅ READY (9 automations - 64%)
+These can be migrated immediately with mappings:
 
-2. **Map Insight Objects** 
-   - Identify Cloud Insight module equivalents
+1. **CM: Modify 'Onboard Tenant'** [188] - 2 mapped entities
+2. **Escalation4Incident | FEDRAMPSCREENSHARE | Create** [203] - 1 mapped entity
+3. **Escalation4Incident | FEDRAMPSCREENSHARE | Update** [204] - 1 mapped entity
+4. **Escalation4Incident | PSD | Create v1** [206] - 1 mapped entity
+5. **Escalation4Incident | PSD| Update v1** [207] - 1 mapped entity
+6. **Escalation4Incident | PSD| Update| Issue type** [208] - 2 mapped entities
+7. **Escalation4Incident | SDSD | Create v1** [209] - 1 mapped entity
+8. **Escalation4Incident | SDSD | Update v1** [210] - 1 mapped entity
+9. **FRSS | nFeed Team Object CF -> Insight Team CF Synchronization** [354] - 2 mapped entities
 
-3. **Generate Migrated Automation JSONs**
-   - Create new automation files with Cloud IDs
+### 🔴 BLOCKED (5 automations - 36%)
+These have references to non-existent Insight objects that must be resolved:
 
-4. **Validate & Test**
-   - Import automations to Cloud
-   - Test execution in Cloud environment
+1. **CM: Modify 'Customer Request Type'** [187] - 1 unmapped insight object (PDI-2177)
+2. **Harness CRs | Update Jira Issue with Assigned Team Insight Key** [275] - 1 unmapped insight object (REL-587081)
+3. **LogicGate->Jira Feature (FLA) and Assigned Team Synchronization** [340] - 1 unmapped insight object (PTCI-1561)
+4. **Productboard->Jira Feature (FLA) and Assigned Team Synchronization** [362] - 1 unmapped insight object (PTCI-1628)
+5. **Service Desk | Aggregate 'Request Participants' to 'Watchers' list** [220] - 1 unmapped insight object (REL-442409)
 
 ## Generated Files
 

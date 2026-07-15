@@ -1,0 +1,37 @@
+[
+    {
+        "cloud_id":  "customfield_10259",
+        "dc_name":  "Implementation Steps",
+        "dc_id":  "customfield_13801",
+        "cloud_name":  "Implementation Steps",
+        "notes":  "Using non-migrated version"
+    },
+    {
+        "cloud_id":  "customfield_10279",
+        "dc_name":  "Verification Steps",
+        "dc_id":  "customfield_19525",
+        "cloud_name":  "Verification Steps",
+        "notes":  "Using non-migrated version"
+    },
+    {
+        "cloud_id":  "customfield_10277",
+        "dc_name":  "Backout Steps",
+        "dc_id":  "customfield_19526",
+        "cloud_name":  "Backout Steps",
+        "notes":  "Using non-migrated version"
+    },
+    {
+        "cloud_id":  "customfield_10382",
+        "dc_name":  "Assigned Team (Text Field) - PB",
+        "dc_id":  "customfield_23101",
+        "cloud_name":  "Assigned Team (Text Field) - PB",
+        "notes":  "Exact match found"
+    },
+    {
+        "cloud_id":  "UNKNOWN",
+        "dc_name":  "NOT FOUND",
+        "dc_id":  "customfield_11312",
+        "cloud_name":  "UNKNOWN",
+        "notes":  "Field not accessible in DC - may need manual review"
+    }
+]
