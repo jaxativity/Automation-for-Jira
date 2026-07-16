@@ -33,7 +33,7 @@
                            "component":  "CONDITION",
                            "schemaVersion":  1,
                            "type":  "jira.jql.condition",
-                           "value":  "\"Customer Request Type\" = \"Install Relativity Application\"",
+                           "value":  "cf[10010] = \"Install Relativity Application\"",
                            "children":  [
 
                                         ],
@@ -74,20 +74,19 @@
                        {
                            "id":  "6552",
                            "component":  "ACTION",
-                           "schemaVersion":  1,
-                           "type":  "com.onresolve.jira.groovy.groovyrunner:execute-script-issue-action",
+                           "schemaVersion":  6,
+                           "type":  "jira.issue.edit",
                            "value":  {
-                                         "parameters":  {
-                                                            "note":  [
-                                                                         "Update Change Type field based on Application \"R1 Approved\" field"
-                                                                     ],
-                                                            "FIELD_INLINE_SCRIPT":  [
-                                                                                        "import com.atlassian.jira.component.ComponentAccessor;\nimport com.atlassian.jira.event.type.EventDispatchOption;\nimport com.atlassian.jira.issue.MutableIssue;\n\ndef final INSIGHT_R1_SCHEMA_NAME = \"RelativityOne\"\ndef final INSIGHT_APPLICATION_OBJECT_NAME = \"Application\"\ndef final INSIGHT_APPLICATION_OBJECT_ATTR_ACCOUNT = \"R1 Approved\";\ndef final JIRA_APPLICATION_CF = \"Application\"\ndef final JIRA_CHANGE_TYPE_CF = \"Change Type\"\ndef final JIRA_CHANGE_TYPE_NORMAL_OPTION = \"Normal\"\ndef final JIRA_CHANGE_TYPE_STANDARD_OPTION = \"Standard\"\n\ndef insightIqlFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.IQLFacade\"); \ndef insightIqlFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightIqlFacadeClass);\ndef insightObjectSchemaFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectSchemaFacade\"); \ndef insightObjectSchemaFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectSchemaFacadeClass);\ndef insightObjectFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectFacade\");\ndef insightObjectFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectFacadeClass);\ndef insightObjectAttributeFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectTypeAttributeFacade\");\ndef insightObjectAttributeFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectAttributeFacadeClass);\ndef insightObjectAttributeBeanFactory = ComponentAccessor.getOSGiComponentInstanceOfType(ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.services.model.factory.ObjectAttributeBeanFactory\"));\n\ndef cfManager = ComponentAccessor.getCustomFieldManager();\ndef applicationCf = cfManager.getCustomFieldObjectByName(JIRA_APPLICATION_CF)\ndef applicationValue = issue.getCustomFieldValue(applicationCf)\n\ndef insightApplicationObject = insightObjectFacade.loadObjectBean(applicationValue[0].getId())\ndef insightApplicationR1ApprovedValue = insightObjectFacade.loadObjectAttributeBean(insightApplicationObject.getId(), insightObjectAttributeFacade.loadObjectTypeAttributeBean(insightApplicationObject.getObjectTypeId(), INSIGHT_APPLICATION_OBJECT_ATTR_ACCOUNT)?.getId())?.getObjectAttributeValueBeans()?.getAt(0)?.getBooleanValue();\n\ndef changeTypeCf = cfManager.getCustomFieldObjectByName(JIRA_CHANGE_TYPE_CF)    \ndef changeTypeCfConfig = changeTypeCf.getRelevantConfig(issue)\ndef optionsManager = ComponentAccessor.optionsManager.getOptions(changeTypeCfConfig)\ndef changeTypeNormal = optionsManager?.find { JIRA_CHANGE_TYPE_NORMAL_OPTION.equals(it.toString()) }\ndef changeTypeStandard = optionsManager?.find { JIRA_CHANGE_TYPE_STANDARD_OPTION.equals(it.toString()) }\n\ndef issueManager = ComponentAccessor.getIssueManager()\ndef user = ComponentAccessor.getJiraAuthenticationContext().getLoggedInUser()\n\ndef mutableIssue = (MutableIssue)issue\n\nif (insightApplicationR1ApprovedValue == true) {\n\tmutableIssue.setCustomFieldValue(changeTypeCf,changeTypeStandard)\n}\nelse {\n    mutableIssue.setCustomFieldValue(changeTypeCf,changeTypeNormal)\n}\n\nissueManager.updateIssue(user, mutableIssue, EventDispatchOption.DO_NOT_DISPATCH, false)\n"
-                                                                                    ],
-                                                            "FIELD_SCRIPT_FILE":  [
-                                                                                      ""
-                                                                                  ]
-                                                        }
+                                         "operations":  [
+                                                            {
+                                                                "fieldId":  "Change Type",
+                                                                "fieldType":  "custom",
+                                                                "type":  "SET",
+                                                                "value":  "{{#if(issue.Application.R1 Approved)}}Standard{{else}}Normal{{/}}"
+                                                            }
+                                                        ],
+                                         "sendNotifications":  false,
+                                         "useLegacyRendering":  false
                                      },
                            "children":  [
 
