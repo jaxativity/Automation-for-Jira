@@ -1,0 +1,18 @@
+{
+    "actionTypes":  [
+                        "com.onresolve.jira.groovy.groovyrunner:execute-script-issue-action",
+                        "jira.issue.edit"
+                    ],
+    "id":  187,
+    "event":  "jira:issue_created",
+    "trigger":  "jira.issue.event.trigger:created",
+    "description":  "Updates the Summary and Description fields of the \u0027Customer Request Type\u0027 JSD template when a change control is submitted.",
+    "conditionCount":  null,
+    "state":  "ENABLED",
+    "name":  "CM: Modify \u0027Customer Request Type\u0027",
+    "actionCount":  2,
+    "insightRefs":  [
+
+                    ],
+    "projectIds":  "16300"
+}
