@@ -1,0 +1,76 @@
+{
+    "id":  230,
+    "clientKey":  "com.codebarrel.tenant.global",
+    "name":  "FRSS | nFeed Team Object CF -\u003e Insight Team CF Synchronization.",
+    "state":  "ENABLED",
+    "canOtherRuleTrigger":  false,
+    "notifyOnError":  "FIRSTERROR",
+    "authorAccountId":  "JIRAUSER27001",
+    "actorAccountId":  "JIRAUSER27001",
+    "created":  1624041803897,
+    "updated":  1634235489127,
+    "trigger":  {
+                    "id":  "9112",
+                    "component":  "TRIGGER",
+                    "schemaVersion":  2,
+                    "type":  "jira.issue.field.changed",
+                    "value":  {
+                                  "synchronous":  false,
+                                  "fields":  [
+                                                 {
+                                                     "value":  "customfield_11312",
+                                                     "type":  "field"
+                                                 }
+                                             ],
+                                  "actions":  [
+                                                  "create",
+                                                  "edit"
+                                              ]
+                              },
+                    "children":  [
+
+                                 ],
+                    "conditions":  [
+
+                                   ]
+                },
+    "components":  [
+                       {
+                           "id":  "9113",
+                           "component":  "ACTION",
+                           "schemaVersion":  1,
+                           "type":  "com.onresolve.jira.groovy.groovyrunner:execute-script-issue-action",
+                           "value":  {
+                                         "parameters":  {
+                                                            "note":  [
+                                                                         "nFeed Team object CF -\u003e Insight Team CF Synchronization."
+                                                                     ],
+                                                            "FIELD_INLINE_SCRIPT":  [
+                                                                                        "import com.atlassian.jira.component.ComponentAccessor;\nimport com.atlassian.jira.issue.MutableIssue;\nimport com.atlassian.jira.event.type.EventDispatchOption\nimport org.apache.commons.lang3.StringUtils;\n\n\ndef final INSIGHT_R1_SCHEMA_NAME=\"RelativityOne\"\ndef final INSIGHT_PEOPLE_AND_TEAMS_SCHEMA_NAME=\"People \u0026 Teams\"\ndef final INSIGHT_TEAM_OBJECT_NAME=\"Team\"\n\ndef final JIRA_ENG_TEAM_CF_ID = 11312\ndef final JIRA_ASSIGNED_GROUP_CF_ID = 19509\n\ndef final INSIGHT_ASSIGNED_GROUP_OBJECT_ATTR_NAME = \u0027Team Name\u0027;\n\n// JIRA components\ndef issueManager =  ComponentAccessor.getIssueManager()\ndef customFieldManager = ComponentAccessor.getCustomFieldManager()\ndef user = ComponentAccessor.getJiraAuthenticationContext().getLoggedInUser()\n\n// Insight components\ndef insightIqlFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.IQLFacade\"); \ndef insightIqlFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightIqlFacadeClass);\ndef insightObjectSchemaFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectSchemaFacade\"); \ndef insightObjectSchemaFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectSchemaFacadeClass);\ndef insightObjectFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectFacade\");\ndef insightObjectFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectFacadeClass);\ndef insightObjectAttributeFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectTypeAttributeFacade\");\ndef insightObjectAttributeFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectAttributeFacadeClass);\ndef insightObjectAttributeBeanFactory = ComponentAccessor.getOSGiComponentInstanceOfType(ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.services.model.factory.ObjectAttributeBeanFactory\"));\n\n// nFeed components\ndef plugin = ComponentAccessor.getPluginAccessor().getPlugin(\"com.valiantys.jira.plugins.SQLFeed\");\ndef serviceClass = plugin.getClassLoader().loadClass(\"com.valiantys.nfeed.api.IFieldValueService\");\ndef fieldValueService = ComponentAccessor.getOSGiComponentInstanceOfType(serviceClass);\n  \n// Load test issue (for debugging only)  \n//def issue = (MutableIssue)issueManager.getIssueObject(\"REL-442409\")\n\n// Retrieve nFeed Eng-Team values.\ndef cfEngTeam = customFieldManager.getCustomFieldObject(JIRA_ENG_TEAM_CF_ID)\ndef nfEngTeamValues = fieldValueService.getFieldValues(issue.getKey(), cfEngTeam.getId());\nlog.warn(\"Eng-Team: \" + nfEngTeamValues)\n\ndef engTeamObjectList=[]\n\nif (!nfEngTeamValues.isEmpty()) {\n    // Define IQL to query PFLA Insight object.\n    def engTeamString = StringUtils.join(nfEngTeamValues, \"\\\", \\\"\")\n    engTeamString = StringUtils.wrap(engTeamString, \"\\\"\")\n    def engTeamIql = \"objectType = \\\"\"+INSIGHT_TEAM_OBJECT_NAME+\"\\\" AND \\\"\"+INSIGHT_ASSIGNED_GROUP_OBJECT_ATTR_NAME+\"\\\" IN (\"+engTeamString+\")\"\n    def engTeamObjectSchemaBean = insightObjectSchemaFacade.findObjectSchemaBeans().find{it.name.indexOf(INSIGHT_PEOPLE_AND_TEAMS_SCHEMA_NAME) \u003e= 0}\n\tengTeamObjectList = insightIqlFacade.findObjectsByIQLAndSchema(engTeamObjectSchemaBean.id, engTeamIql.toString());  \n    log.warn(\"Assigned Group:\" + engTeamObjectList)      \n}\n\ndef cfAssignedGroup = customFieldManager.getCustomFieldObject(JIRA_ASSIGNED_GROUP_CF_ID)\nissue.setCustomFieldValue(cfAssignedGroup, engTeamObjectList)\n\n// Update issue.\nissueManager.updateIssue(user, issue, EventDispatchOption.DO_NOT_DISPATCH, false)\n"
+                                                                                    ],
+                                                            "FIELD_SCRIPT_FILE":  [
+                                                                                      ""
+                                                                                  ]
+                                                        }
+                                     },
+                           "children":  [
+
+                                        ],
+                           "conditions":  [
+
+                                          ]
+                       }
+                   ],
+    "projects":  [
+                     {
+                         "projectId":  "10078",
+                         "projectTypeKey":  "software"
+                     }
+                 ],
+    "labels":  [
+                   14
+               ],
+    "tags":  [
+
+             ]
+}

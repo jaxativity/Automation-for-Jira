@@ -1,0 +1,115 @@
+{
+    "id":  253,
+    "clientKey":  "com.codebarrel.tenant.global",
+    "name":  "Service Desk | Aggregate \u0027Request Participants\u0027 to \u0027Watchers\u0027 list",
+    "state":  "ENABLED",
+    "description":  "Utilized for Service Desk projects to copy \u0027Request Participants\u0027 to the \u0027Watchers\u0027 list.",
+    "canOtherRuleTrigger":  false,
+    "notifyOnError":  "FIRSTERROR",
+    "authorAccountId":  "JIRAUSER27001",
+    "actorAccountId":  "JIRAUSER27001",
+    "created":  1644616758103,
+    "updated":  1715285810423,
+    "trigger":  {
+                    "id":  "23269",
+                    "component":  "TRIGGER",
+                    "schemaVersion":  1,
+                    "type":  "jira.multiple.issue.event",
+                    "value":  {
+                                  "synchronous":  false,
+                                  "events":  [
+                                                 {
+                                                     "key":  "jira:issue_created",
+                                                     "event":  "issue_created",
+                                                     "system":  false
+                                                 },
+                                                 {
+                                                     "key":  "jira:issue_updated",
+                                                     "event":  "issue_updated",
+                                                     "system":  false
+                                                 }
+                                             ]
+                              },
+                    "children":  [
+
+                                 ],
+                    "conditions":  [
+
+                                   ]
+                },
+    "components":  [
+                       {
+                           "id":  "23270",
+                           "component":  "ACTION",
+                           "schemaVersion":  1,
+                           "type":  "com.onresolve.jira.groovy.groovyrunner:execute-script-issue-action-v2",
+                           "value":  {
+                                         "note":  "Aggregate \u0027Request Participants\u0027 to \u0027Watchers\u0027 list",
+                                         "scriptConfig":  {
+                                                              "script":  "import com.atlassian.jira.component.ComponentAccessor\nimport com.atlassian.jira.user.ApplicationUser\n\ndef issueManager = ComponentAccessor.getIssueManager()\ndef watcherManager = ComponentAccessor.getWatcherManager()\ndef customFieldManager = ComponentAccessor.getCustomFieldManager()\n\ndef requestParticipantCf = customFieldManager.getCustomFieldObjectByName(\"Request participants\")\ndef requestParticipantsList = (List)issue.getCustomFieldValue(requestParticipantCf)\ndef watchersList = (List)watcherManager.getWatchersUnsorted(issue)\n\ndef watchersToAddList = requestParticipantsList - watchersList\n// def watchersToRemoveList = watchersList - requestParticipantsList\n\nwatchersToAddList.each {\n    watcherManager.startWatching((ApplicationUser)it,issue)\n}\n\n//watchersToRemoveList.each {\n//    watcherManager.stopWatching((ApplicationUser)it,issue)\n//}\n",
+                                                              "parameters":  {
+
+                                                                             }
+                                                          },
+                                         "errors":  {
+
+                                                    }
+                                     },
+                           "children":  [
+
+                                        ],
+                           "conditions":  [
+
+                                          ]
+                       }
+                   ],
+    "projects":  [
+                     {
+                         "projectId":  "10046",
+                         "projectTypeKey":  "service_desk"
+                     },
+                     {
+                         "projectId":  "10045",
+                         "projectTypeKey":  "service_desk"
+                     },
+                     {
+                         "projectId":  "10049",
+                         "projectTypeKey":  "service_desk"
+                     },
+                     {
+                         "projectId":  "10080",
+                         "projectTypeKey":  "service_desk"
+                     },
+                     {
+                         "projectId":  "10125",
+                         "projectTypeKey":  "service_desk"
+                     },
+                     {
+                         "projectId":  "10035",
+                         "projectTypeKey":  "service_desk"
+                     },
+                     {
+                         "projectId":  "10040",
+                         "projectTypeKey":  "service_desk"
+                     },
+                     {
+                         "projectId":  "10053",
+                         "projectTypeKey":  "service_desk"
+                     },
+                     {
+                         "projectId":  "10062",
+                         "projectTypeKey":  "service_desk"
+                     },
+                     {
+                         "projectId":  "10075",
+                         "projectTypeKey":  "service_desk"
+                     }
+                 ],
+    "labels":  [
+                   11,
+                   20
+               ],
+    "tags":  [
+
+             ]
+}

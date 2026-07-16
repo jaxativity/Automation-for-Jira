@@ -1,0 +1,88 @@
+{
+    "id":  428,
+    "clientKey":  "com.codebarrel.tenant.global",
+    "name":  "Escalation4Incident | PSD| Update| Issue type",
+    "state":  "ENABLED",
+    "description":  "Utilized for Engineering escalations to generate a PagerDuty notification in conjunction with Informatica.",
+    "canOtherRuleTrigger":  false,
+    "notifyOnError":  "FIRSTERROR",
+    "authorAccountId":  "JIRAUSER27001",
+    "actorAccountId":  "JIRAUSER27001",
+    "created":  1726755950533,
+    "updated":  1726822360833,
+    "trigger":  {
+                    "id":  "24090",
+                    "component":  "TRIGGER",
+                    "schemaVersion":  2,
+                    "type":  "jira.issue.field.changed",
+                    "value":  {
+                                  "synchronous":  false,
+                                  "fields":  [
+                                                 {
+                                                     "value":  "issuetype",
+                                                     "type":  "field"
+                                                 }
+                                             ],
+                                  "actions":  [
+
+                                              ]
+                              },
+                    "children":  [
+
+                                 ],
+                    "conditions":  [
+
+                                   ]
+                },
+    "components":  [
+                       {
+                           "id":  "24091",
+                           "component":  "CONDITION",
+                           "schemaVersion":  1,
+                           "type":  "jira.jql.condition",
+                           "value":  "project = \"PSD\" and priority in (P1, P2) and issuetype = \"Incident\" and \"PagerDuty ID\" is EMPTY and statusCategory != Done and \"Resolved by Support\" is EMPTY",
+                           "children":  [
+
+                                        ],
+                           "conditions":  [
+
+                                          ]
+                       },
+                       {
+                           "id":  "24092",
+                           "component":  "ACTION",
+                           "schemaVersion":  1,
+                           "type":  "com.onresolve.jira.groovy.groovyrunner:execute-script-issue-action-v2",
+                           "value":  {
+                                         "note":  "Escalate to PagerDuty via REST API",
+                                         "scriptConfig":  {
+                                                              "script":  "import com.atlassian.jira.component.ComponentAccessor;\r\nimport com.atlassian.jira.event.type.EventDispatchOption;\r\nimport com.atlassian.jira.issue.MutableIssue;\r\nimport groovy.json.*\r\nimport org.apache.http.client.methods.*\r\nimport org.apache.http.entity.*\r\nimport org.apache.http.impl.client.*\r\nimport com.onresolve.scriptrunner.db.DatabaseUtil\r\n\r\ndef final JIRA_ASSIGNED_GROUP_CF_ID = 19509\r\ndef final INSIGHT_TEAM_PAGER_DUTY_ESCALATION_SERVICE_ATTR_NAME = \u0027Pager Duty Escalation Service\u0027\r\ndef final INSIGHT_ESCALATION_SERVICE_PAGERDUTYAPIKEY_ATTR_NAME= \u0027PagerDutyApiKey\u0027\r\n\r\n// Insight components\r\ndef insightIqlFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.IQLFacade\"); \r\ndef insightIqlFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightIqlFacadeClass);\r\ndef insightObjectSchemaFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectSchemaFacade\"); \r\ndef insightObjectSchemaFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectSchemaFacadeClass);\r\ndef insightObjectFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectFacade\");\r\ndef insightObjectFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectFacadeClass);\r\ndef insightObjectAttributeFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectTypeAttributeFacade\");\r\ndef insightObjectAttributeFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectAttributeFacadeClass);\r\ndef insightObjectAttributeBeanFactory = ComponentAccessor.getOSGiComponentInstanceOfType(ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.services.model.factory.ObjectAttributeBeanFactory\"));\r\n\r\n// Jira components\r\ndef customFieldManager = ComponentAccessor.getCustomFieldManager()\r\ndef commentManager = ComponentAccessor.getCommentManager()\r\ndef issueManager =  ComponentAccessor.getIssueManager()\r\n\r\n// Load test issue (for debugging only)  \r\n//def issue = issueManager.getIssueObject(\"REL-587081\")\r\n\r\n// Exit script if status category is completed.\r\nif (issue.getStatus().getStatusCategory().getKey().equals(\"COMPLETE\")) {\r\n\tlog.warn(\"PagerDuty escalation ignored because issue is in a completed state for \" + issue.getKey())\r\n    return\r\n}\r\n\r\n// Exit script if issue has already been sent to PagerDuty.\r\ndef pdIdCf = customFieldManager.getCustomFieldObjectsByName(\"PagerDuty ID\")[0]\r\nif (issue.getCustomFieldValue(pdIdCf) != null)\r\n{\r\n\tlog.warn(\"PagerDuty escalation ignored because escalation has already been sent for \" + issue.getKey())\r\n    return   \r\n}\r\n\r\n// Retrieve Insight object Assigned Group attribute values\r\ndef cfAssignedGroup = customFieldManager.getCustomFieldObject(JIRA_ASSIGNED_GROUP_CF_ID)\r\ndef cfAssignedGroupValue = issue.getCustomFieldValue(cfAssignedGroup)\r\ndef insightAssignedGroupObject = cfAssignedGroupValue[0]\r\n\r\nlog.warn(\"Assigned Group: \" + insightAssignedGroupObject)\r\n\r\ndef insightPDEscalationServiceObject = insightObjectFacade.loadObjectBean(insightObjectFacade.loadObjectAttributeBean(insightAssignedGroupObject.getId(), insightObjectAttributeFacade.loadObjectTypeAttributeBean(insightAssignedGroupObject.getObjectTypeId(), INSIGHT_TEAM_PAGER_DUTY_ESCALATION_SERVICE_ATTR_NAME)?.getId())?.getObjectAttributeValueBeans()?.getAt(0)?.getReferencedObjectBeanId());\r\n\r\nif ( insightPDEscalationServiceObject == null ) {\r\n\tcommentManager.create(issue, currentUser, \"Notice: Unable to create PagerDuty incident. The Engineering Team selected is not setup for PagerDuty. Please select a different Engineering team, see this report for FLA team ownership: https://ssrs.kcura.corp/reports/report/Engineering/Feature%20Ownership1\", true)    \r\n    log.warn(\"No PagerDuty Escalation Service found for \" + issue.getKey())\r\n    return\r\n}\r\n\r\ndef insightPagerDutyApiKeyValue = insightObjectFacade.loadObjectAttributeBean(insightPDEscalationServiceObject.getId(), insightObjectAttributeFacade.loadObjectTypeAttributeBean(insightPDEscalationServiceObject.getObjectTypeId(), INSIGHT_ESCALATION_SERVICE_PAGERDUTYAPIKEY_ATTR_NAME)?.getId())?.getObjectAttributeValueBeans()?.getAt(0)?.getTextValue();\r\n\r\nlog.warn(\"Pager Duty API Key: \" + insightPagerDutyApiKeyValue)\r\n\r\n/*\r\n\r\n// Query SQL for Escalation Details.\r\ndef engTeamCf = customFieldManager.getCustomFieldObjectsByName(\"Eng-Team\")[0]\r\ndef escalationDetailsRow = null;\r\nDatabaseUtil.withSql(\u0027EngDb\u0027) { sql -\u003e\r\n\tescalationDetailsRow = sql.firstRow(\u0027select * from [vGetPagerDutyApiKeyForIssueType] where [projectkey]=\\\u0027\u0027+issue.getProjectObject().getKey() +\u0027\\\u0027 and [issuetype]=\\\u0027\u0027+ issue.getIssueType().getName()+\u0027\\\u0027 and [priority]=\\\u0027\u0027 + issue.getPriority().getName() + \u0027\\\u0027 and [teamname]=\\\u0027\u0027 + issue.getCustomFieldValue(engTeamCf).toString() +\u0027\\\u0027\u0027)\r\n}\r\n\r\n// Exit script if no PagerDuty escalation API key is found.\r\nif (escalationDetailsRow == null || escalationDetailsRow[\u0027ApiKey\u0027] == null) {\r\n\tcommentManager.create(issue, currentUser, \"Notice: Unable to create PagerDuty incident. The Engineering Team selected is not setup for PagerDuty. Please select a different Engineering team, see this report for FLA team ownership: https://ssrs.kcura.corp/reports/report/Engineering/Feature%20Ownership1\", true)    \r\n    log.warn(\"No PagerDuty Escalation ApiKey found for \" + issue.getKey())\r\n    return\r\n}\r\n\r\n*/\r\n\r\n// Exit script if no PagerDuty escalation API key is found.\r\nif (insightPagerDutyApiKeyValue == null) {\r\n\tcommentManager.create(issue, currentUser, \"Notice: Unable to create PagerDuty incident. The Engineering Team selected is not setup for PagerDuty. Please select a different Engineering team, see this report for FLA team ownership: https://ssrs.kcura.corp/reports/report/Engineering/Feature%20Ownership1\", true)    \r\n    log.warn(\"No PagerDuty Escalation ApiKey found for \" + issue.getKey())\r\n    return\r\n}\r\n\r\n// Build PagerDuty create incident request.\r\n// def pdApiKey = escalationDetailsRow[\u0027ApiKey\u0027]\r\ndef pdApiKey = insightPagerDutyApiKeyValue\r\ndef incidentMap = [\"event_type\" : \"trigger\", \r\n                   \"service_key\" : pdApiKey,\r\n                   \"description\" : \"Priority:\" +  issue.getPriority().getName() + \", \" + issue.getKey() + \": \" + issue.getSummary() + \"\\nhttps://jira.kcura.com/browse/\" + issue.getKey(),\r\n                   \"incident_key\" : issue.getKey()]\r\n\r\ndef jsonBody = new JsonBuilder(incidentMap).toString()\r\ndef url = \u0027https://events.pagerduty.com/generic/2010-04-15/create_event.json\u0027\r\ndef post = new HttpPost(url)\r\npost.addHeader(\"Content-type\", \"application/json\")\r\npost.addHeader(\"Authorization\", \"Token token=XAtTK3wyr7nsctt83sYx\")\r\npost.setEntity(new StringEntity(jsonBody))\r\n\r\n// Send request to PagerDuty\r\ndef client = HttpClientBuilder.create().build()\r\ndef response = client.execute(post)\r\n\r\ndef responseCode = response.getStatusLine().getStatusCode()\r\nlog.warn(\"PagerDuty create incident status code for \" + issue.getKey() + \": \" + response.getStatusLine().getStatusCode())\r\n\r\n// Retry sending request if first attempt was unsuccessful.\r\ndef retryCount = 0\r\nwhile ((responseCode \u003c 200 \u0026\u0026 responseCode \u003e 299 ) \u0026\u0026 retryCount \u003c 50) {\r\n    sleep(10000)\r\n    log.warn (\"Retrying PagerDuty create incident request for \" + issue.getKey())    \r\n    response = client.execute(post)\r\n\tlog.warn(\"PagerDuty create incident status code for \" + issue.getKey() + \": \" + response.getStatusLine().getStatusCode())\r\n    retryCount++\r\n\t\r\n\tif (retryCount \u003e= 50) {\r\n\t\tcommentManager.create(issue, currentUser, \"Maximum retries (50) reached. Unable to create incident in PagerDuty. \" + response.toString(), true)\r\n\t\treturn\r\n\t}\r\n}\r\n\r\ndef bufferedReader = new BufferedReader(new InputStreamReader(response.getEntity().getContent()))\r\ndef jsonResponse = bufferedReader.getText()\r\n\r\nlog.warn(\"PagerDuty create incident response: \" + jsonResponse)\r\n\r\n// Wait 2 seconds before retrieving PagerDuty incident details\r\nsleep(2000)\r\n\r\n// Get PagerDuty incident details.\r\nurl = \u0027https://api.pagerduty.com/incidents?incident_key=\u0027+issue.getKey()\r\ndef get = new HttpGet(url)\r\nget.addHeader(\"Authorization\", \"Token token=XAtTK3wyr7nsctt83sYx\")\r\nget.addHeader(\"Accept\", \"application/vnd.pagerduty+json;version=2\")\r\nresponse = client.execute(get)\r\n\r\nbufferedReader = new BufferedReader(new InputStreamReader(response.getEntity().getContent()))\r\njsonResponse = bufferedReader.getText()\r\n\r\ndef slurper = new JsonSlurper()\r\ndef resultMap = slurper.parseText(jsonResponse)\r\n\r\ndef isIncidentCreated = (resultMap[\"incidents\"][\"id\"] == null || resultMap[\"incidents\"][\"id\"] == []) ? false : true\r\n\r\n// Retry sending request if first attempt was unsuccessful and if incident has not yet been created in PagerDuty\r\nretryCount = 0\r\nwhile (((responseCode \u003c 200 \u0026\u0026 responseCode \u003e 299) || !isIncidentCreated) \u0026\u0026 retryCount \u003c 50) {\r\n    sleep(10000)\r\n    log.warn (\"Retrying get PagerDuty incident details request for \" + issue.getKey())    \r\n    response = client.execute(get)\r\n\r\n\tbufferedReader = new BufferedReader(new InputStreamReader(response.getEntity().getContent()))\r\n\tjsonResponse = bufferedReader.getText()\r\n\tresultMap = slurper.parseText(jsonResponse)\r\n\t\r\n\tisIncidentCreated = (resultMap[\"incidents\"][\"id\"] == null || resultMap[\"incidents\"][\"id\"] == []) ? false : true\r\n\r\n    log.info(\"Get PagerDuty incident details status code for \" + issue.getKey() + \": \" + response.getStatusLine().getStatusCode())   \r\n\tretryCount++\r\n\t\r\n\tif (retryCount \u003e= 50) {\r\n\t\tcommentManager.create(issue, currentUser, \"Maximum retries (50) reached. Unable to create incident in PagerDuty. \", true)\r\n\t\tlog.warn(\"Maximum retries (50) reached. Unable to create incident in PagerDuty. \" + jsonResponse.toString())\r\n        return\r\n\t}\t\r\n}\r\n\r\ncommentManager.create(issue, currentUser, \"Created PagerDuty incident.\", true)\r\nlog.info(\"Created PagerDuty incident. PagerDuty incident JSON details: \" + jsonResponse.toString())\r\n\r\ndef pagerDutyIdCf = customFieldManager.getCustomFieldObjectByName(\"PagerDuty ID\")\r\ndef pagerDutyStatusCf = customFieldManager.getCustomFieldObjectByName(\"PagerDuty Status\")\r\ndef pagerDutyIncidentUrlCf = customFieldManager.getCustomFieldObjectByName(\"PagerDuty Incident URL\")\r\ndef pagerDutyTeamCf = customFieldManager.getCustomFieldObjectByName(\"PagerDuty Team\")\r\n\r\ndef mutableIssue = (MutableIssue)issue\r\nmutableIssue.setCustomFieldValue(pagerDutyIdCf, resultMap[\"incidents\"][0][\"id\"])\r\nmutableIssue.setCustomFieldValue(pagerDutyStatusCf, resultMap[\"incidents\"][0][\"status\"].toString())\r\nmutableIssue.setCustomFieldValue(pagerDutyIncidentUrlCf, resultMap[\"incidents\"][0][\"html_url\"].toString())\r\n\r\ndef teams = \"\"\r\nresultMap[\"incidents\"][0][\"teams\"].each() { team -\u003e \r\n    teams += team[\"summary\"].toString()\r\n}\r\n\r\nmutableIssue.setCustomFieldValue(pagerDutyTeamCf, teams)\r\nissueManager.updateIssue(currentUser, mutableIssue, EventDispatchOption.DO_NOT_DISPATCH, false)\r\n",
+                                                              "parameters":  {
+
+                                                                             }
+                                                          },
+                                         "errors":  {
+
+                                                    }
+                                     },
+                           "children":  [
+
+                                        ],
+                           "conditions":  [
+
+                                          ]
+                       }
+                   ],
+    "projects":  [
+                     {
+                         "projectId":  "10123",
+                         "projectTypeKey":  "service_desk"
+                     }
+                 ],
+    "labels":  [
+
+               ],
+    "tags":  [
+
+             ]
+}

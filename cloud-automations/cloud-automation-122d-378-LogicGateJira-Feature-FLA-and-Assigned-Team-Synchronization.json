@@ -1,0 +1,93 @@
+{
+    "id":  378,
+    "clientKey":  "com.codebarrel.tenant.global",
+    "name":  "LogicGate-\u003eJira Feature (FLA) and Assigned Team Synchronization",
+    "state":  "ENABLED",
+    "description":  "Utilized by CTE project.",
+    "canOtherRuleTrigger":  false,
+    "notifyOnError":  "FIRSTERROR",
+    "authorAccountId":  "JIRAUSER27001",
+    "actorAccountId":  "JIRAUSER27001",
+    "created":  1694547711757,
+    "updated":  1694617871480,
+    "trigger":  {
+                    "id":  "19348",
+                    "component":  "TRIGGER",
+                    "schemaVersion":  1,
+                    "type":  "jira.issue.event.trigger:created",
+                    "value":  {
+                                  "synchronous":  false,
+                                  "eventKey":  "jira:issue_created",
+                                  "issueEvent":  "issue_created"
+                              },
+                    "children":  [
+
+                                 ],
+                    "conditions":  [
+
+                                   ]
+                },
+    "components":  [
+                       {
+                           "id":  "19349",
+                           "component":  "CONDITION",
+                           "schemaVersion":  3,
+                           "type":  "jira.issue.condition",
+                           "value":  {
+                                         "selectedField":  {
+                                                               "type":  "ID",
+                                                               "value":  "issuetype"
+                                                           },
+                                         "selectedFieldType":  "issuetype",
+                                         "comparison":  "ONE_OF",
+                                         "compareValue":  {
+                                                              "type":  "ID",
+                                                              "value":  "[\"11601\"]",
+                                                              "multiValue":  true
+                                                          }
+                                     },
+                           "children":  [
+
+                                        ],
+                           "conditions":  [
+
+                                          ]
+                       },
+                       {
+                           "id":  "19350",
+                           "component":  "ACTION",
+                           "schemaVersion":  1,
+                           "type":  "com.onresolve.jira.groovy.groovyrunner:execute-script-issue-action-v2",
+                           "value":  {
+                                         "note":  "Aha-\u003eJira Feature (FLA) and Assigned Team Synchronization Script",
+                                         "scriptConfig":  {
+                                                              "script":  "import com.atlassian.jira.component.ComponentAccessor;\nimport com.atlassian.jira.issue.MutableIssue;\nimport com.atlassian.jira.event.type.EventDispatchOption\nimport org.apache.commons.lang3.StringUtils;\n\ndef final INSIGHT_R1_SCHEMA_NAME=\"RelativityOne\"\ndef final INSIGHT_PEOPLE_AND_TEAMS_SCHEMA_NAME=\"People \u0026 Teams\"\n\ndef final JIRA_FEATURE_FLA_CF_ID = 21500\ndef final JIRA_FEATURE_FLA_TEXTFIELD_CF_ID = 22201\ndef final JIRA_ASSIGNED_TEAM_CF_ID = 19509\ndef final JIRA_ASSIGNED_TEAM_TEXTFIELD_CF_ID = 23101\n\n// JIRA components\ndef issueManager =  ComponentAccessor.getIssueManager()\ndef customFieldManager = ComponentAccessor.getCustomFieldManager()\ndef user = ComponentAccessor.getJiraAuthenticationContext().getLoggedInUser()\n\n// Insight components\ndef insightIqlFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.IQLFacade\"); \ndef insightIqlFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightIqlFacadeClass);\ndef insightObjectSchemaFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectSchemaFacade\"); \ndef insightObjectSchemaFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectSchemaFacadeClass);\ndef insightObjectFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectFacade\");\ndef insightObjectFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectFacadeClass);\ndef insightObjectAttributeFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectTypeAttributeFacade\");\ndef insightObjectAttributeFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectAttributeFacadeClass);\ndef insightObjectAttributeBeanFactory = ComponentAccessor.getOSGiComponentInstanceOfType(ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.services.model.factory.ObjectAttributeBeanFactory\"));\n\n  \n// Load test issue (for debugging only)  \n//def issue = (MutableIssue)issueManager.getIssueObject(\"PDI-2177\")\n\ndef cfFeatureFLATextfield = customFieldManager.getCustomFieldObject(JIRA_FEATURE_FLA_TEXTFIELD_CF_ID)\ndef cfFeatureFLATextfieldValue = issue.getCustomFieldValue(cfFeatureFLATextfield)\nlog.warn(\"Feature (FLA) (Text Field) \" + cfFeatureFLATextfieldValue)\ndef cfAssignedTeamTextfield = customFieldManager.getCustomFieldObject(JIRA_ASSIGNED_TEAM_TEXTFIELD_CF_ID)\ndef cfAssignedTeamTextfieldValue = issue.getCustomFieldValue(cfAssignedTeamTextfield)\nlog.warn(\"Assigned Team (Text Field) \" + cfAssignedTeamTextfieldValue)\n\nif (cfFeatureFLATextfieldValue !=  null) {    \n\t// Define IQL to query FLA Insight object.\n\tdef iql = \"objectType in (\\\"L1 Feature\\\", \\\"L2 Feature\\\", \\\"L3 Feature\\\", \\\"L4 Feature\\\") and Name=\\\"\" + cfFeatureFLATextfieldValue + \"\\\"\"\n\n\tlog.warn(\"IQL: \" + iql) \n\n\tdef objectSchemaBean = insightObjectSchemaFacade.findObjectSchemaBeans().find{it.name.indexOf(INSIGHT_R1_SCHEMA_NAME) \u003e= 0}\n\tdef objectList = insightIqlFacade.findObjectsByIQLAndSchema(objectSchemaBean.id, iql.toString());                                                              \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\tlog.warn(\"Feature FLA Object(s): \" + objectList)\n\n\t// Set PFLA Insight Object into Feature custom field.\n\tdef cfFeatureFLA = customFieldManager.getCustomFieldObject(JIRA_FEATURE_FLA_CF_ID)\n\tissue.setCustomFieldValue(cfFeatureFLA, objectList)\n}\n\nif (cfAssignedTeamTextfieldValue !=  null) {    \n\t// Define IQL to query Team Insight object.\n\tdef iql = \"objectType=Team and \\\"Team Name\\\"=\\\"\" + cfAssignedTeamTextfieldValue + \"\\\"\"\n\n\tlog.warn(\"IQL: \" + iql) \n\n\tdef objectSchemaBean = insightObjectSchemaFacade.findObjectSchemaBeans().find{it.name.indexOf(INSIGHT_PEOPLE_AND_TEAMS_SCHEMA_NAME) \u003e= 0}\n\tdef objectList = insightIqlFacade.findObjectsByIQLAndSchema(objectSchemaBean.id, iql.toString());                                                              \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\tlog.warn(\"Assignted Team Object(s): \" + objectList)\n\n\t// Set PFLA Insight Object into Feature custom field.\n\tdef cfAssignedTeam = customFieldManager.getCustomFieldObject(JIRA_ASSIGNED_TEAM_CF_ID)\n\tissue.setCustomFieldValue(cfAssignedTeam, objectList)\n}\n\n// Update issue.\nissueManager.updateIssue(user, issue, EventDispatchOption.DO_NOT_DISPATCH, false)",
+                                                              "parameters":  {
+
+                                                                             }
+                                                          },
+                                         "errors":  {
+
+                                                    }
+                                     },
+                           "children":  [
+
+                                        ],
+                           "conditions":  [
+
+                                          ]
+                       }
+                   ],
+    "projects":  [
+                     {
+                         "projectId":  "10041",
+                         "projectTypeKey":  "software"
+                     }
+                 ],
+    "labels":  [
+
+               ],
+    "tags":  [
+
+             ]
+}

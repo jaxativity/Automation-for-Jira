@@ -1,0 +1,112 @@
+{
+    "id":  187,
+    "clientKey":  "com.codebarrel.tenant.global",
+    "name":  "CM: Modify \u0027Customer Request Type\u0027",
+    "state":  "ENABLED",
+    "description":  "Updates the Summary and Description fields of the \u0027Customer Request Type\u0027 JSD template when a change control is submitted.",
+    "canOtherRuleTrigger":  false,
+    "notifyOnError":  "FIRSTERROR",
+    "authorAccountId":  "JIRAUSER27001",
+    "actorAccountId":  "JIRAUSER27001",
+    "created":  1616357063293,
+    "updated":  1616358261913,
+    "trigger":  {
+                    "id":  "6549",
+                    "component":  "TRIGGER",
+                    "schemaVersion":  1,
+                    "type":  "jira.issue.event.trigger:created",
+                    "value":  {
+                                  "synchronous":  false,
+                                  "eventKey":  "jira:issue_created",
+                                  "issueEvent":  "issue_created"
+                              },
+                    "children":  [
+
+                                 ],
+                    "conditions":  [
+
+                                   ]
+                },
+    "components":  [
+                       {
+                           "id":  "6550",
+                           "component":  "CONDITION",
+                           "schemaVersion":  1,
+                           "type":  "jira.jql.condition",
+                           "value":  "\"Customer Request Type\" = \"Install Relativity Application\"",
+                           "children":  [
+
+                                        ],
+                           "conditions":  [
+
+                                          ]
+                       },
+                       {
+                           "id":  "6551",
+                           "component":  "ACTION",
+                           "schemaVersion":  6,
+                           "type":  "jira.issue.edit",
+                           "value":  {
+                                         "operations":  [
+                                                            {
+                                                                "fieldId":  "summary",
+                                                                "fieldType":  "summary",
+                                                                "type":  "SET",
+                                                                "value":  "Install Application {{issue.Application.summary}} on Tenant(s)"
+                                                            },
+                                                            {
+                                                                "fieldId":  "description",
+                                                                "fieldType":  "description",
+                                                                "type":  "SET",
+                                                                "value":  "Application: {{issue.Application.summary}}\n\n{{issue.description}}"
+                                                            }
+                                                        ],
+                                         "sendNotifications":  true,
+                                         "useLegacyRendering":  false
+                                     },
+                           "children":  [
+
+                                        ],
+                           "conditions":  [
+
+                                          ]
+                       },
+                       {
+                           "id":  "6552",
+                           "component":  "ACTION",
+                           "schemaVersion":  1,
+                           "type":  "com.onresolve.jira.groovy.groovyrunner:execute-script-issue-action",
+                           "value":  {
+                                         "parameters":  {
+                                                            "note":  [
+                                                                         "Update Change Type field based on Application \"R1 Approved\" field"
+                                                                     ],
+                                                            "FIELD_INLINE_SCRIPT":  [
+                                                                                        "import com.atlassian.jira.component.ComponentAccessor;\nimport com.atlassian.jira.event.type.EventDispatchOption;\nimport com.atlassian.jira.issue.MutableIssue;\n\ndef final INSIGHT_R1_SCHEMA_NAME = \"RelativityOne\"\ndef final INSIGHT_APPLICATION_OBJECT_NAME = \"Application\"\ndef final INSIGHT_APPLICATION_OBJECT_ATTR_ACCOUNT = \"R1 Approved\";\ndef final JIRA_APPLICATION_CF = \"Application\"\ndef final JIRA_CHANGE_TYPE_CF = \"Change Type\"\ndef final JIRA_CHANGE_TYPE_NORMAL_OPTION = \"Normal\"\ndef final JIRA_CHANGE_TYPE_STANDARD_OPTION = \"Standard\"\n\ndef insightIqlFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.IQLFacade\"); \ndef insightIqlFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightIqlFacadeClass);\ndef insightObjectSchemaFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectSchemaFacade\"); \ndef insightObjectSchemaFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectSchemaFacadeClass);\ndef insightObjectFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectFacade\");\ndef insightObjectFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectFacadeClass);\ndef insightObjectAttributeFacadeClass = ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.channel.external.api.facade.ObjectTypeAttributeFacade\");\ndef insightObjectAttributeFacade = ComponentAccessor.getOSGiComponentInstanceOfType(insightObjectAttributeFacadeClass);\ndef insightObjectAttributeBeanFactory = ComponentAccessor.getOSGiComponentInstanceOfType(ComponentAccessor.getPluginAccessor().getClassLoader().findClass(\"com.riadalabs.jira.plugins.insight.services.model.factory.ObjectAttributeBeanFactory\"));\n\ndef cfManager = ComponentAccessor.getCustomFieldManager();\ndef applicationCf = cfManager.getCustomFieldObjectByName(JIRA_APPLICATION_CF)\ndef applicationValue = issue.getCustomFieldValue(applicationCf)\n\ndef insightApplicationObject = insightObjectFacade.loadObjectBean(applicationValue[0].getId())\ndef insightApplicationR1ApprovedValue = insightObjectFacade.loadObjectAttributeBean(insightApplicationObject.getId(), insightObjectAttributeFacade.loadObjectTypeAttributeBean(insightApplicationObject.getObjectTypeId(), INSIGHT_APPLICATION_OBJECT_ATTR_ACCOUNT)?.getId())?.getObjectAttributeValueBeans()?.getAt(0)?.getBooleanValue();\n\ndef changeTypeCf = cfManager.getCustomFieldObjectByName(JIRA_CHANGE_TYPE_CF)    \ndef changeTypeCfConfig = changeTypeCf.getRelevantConfig(issue)\ndef optionsManager = ComponentAccessor.optionsManager.getOptions(changeTypeCfConfig)\ndef changeTypeNormal = optionsManager?.find { JIRA_CHANGE_TYPE_NORMAL_OPTION.equals(it.toString()) }\ndef changeTypeStandard = optionsManager?.find { JIRA_CHANGE_TYPE_STANDARD_OPTION.equals(it.toString()) }\n\ndef issueManager = ComponentAccessor.getIssueManager()\ndef user = ComponentAccessor.getJiraAuthenticationContext().getLoggedInUser()\n\ndef mutableIssue = (MutableIssue)issue\n\nif (insightApplicationR1ApprovedValue == true) {\n\tmutableIssue.setCustomFieldValue(changeTypeCf,changeTypeStandard)\n}\nelse {\n    mutableIssue.setCustomFieldValue(changeTypeCf,changeTypeNormal)\n}\n\nissueManager.updateIssue(user, mutableIssue, EventDispatchOption.DO_NOT_DISPATCH, false)\n"
+                                                                                    ],
+                                                            "FIELD_SCRIPT_FILE":  [
+                                                                                      ""
+                                                                                  ]
+                                                        }
+                                     },
+                           "children":  [
+
+                                        ],
+                           "conditions":  [
+
+                                          ]
+                       }
+                   ],
+    "projects":  [
+                     {
+                         "projectId":  "10125",
+                         "projectTypeKey":  "service_desk"
+                     }
+                 ],
+    "labels":  [
+                   9
+               ],
+    "tags":  [
+
+             ]
+}
