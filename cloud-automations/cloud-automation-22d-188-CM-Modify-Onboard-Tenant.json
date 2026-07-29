@@ -33,7 +33,7 @@
                            "component":  "CONDITION",
                            "schemaVersion":  1,
                            "type":  "jira.jql.condition",
-                           "value":  "\"Customer Request Type\"=\"Onboard Tenant\"",
+                           "value":  "cf[10010] = \"Onboard Tenant\"",
                            "children":  [
 
                                         ],
